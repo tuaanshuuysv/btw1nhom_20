@@ -3,6 +3,8 @@ package com.example.g20app;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
+import android.widget.TextView;
+import android.content.Intent;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -40,6 +42,11 @@ public class LoginActivity extends AppCompatActivity {
                         "Demo UI — Email: " + email + "\nMật khẩu length: " + pass.length(),
                         Toast.LENGTH_SHORT).show();
             }
+        });
+
+        TextView tvSignup = findViewById(R.id.tvSignup);
+        tvSignup.setOnClickListener(v -> {
+            startActivity(new Intent(LoginActivity.this, RegisterActivity.class));
         });
     }
 }
